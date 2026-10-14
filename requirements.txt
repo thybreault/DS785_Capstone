@@ -1,0 +1,20 @@
+# Ingestion / transformation
+pandas
+numpy
+requests
+python-dotenv
+openpyxl
+pyarrow
+# Modeling (later lessons)
+scikit-learn
+scipy
+statsmodels
+xgboost
+shap
+# Visualization
+matplotlib
+seaborn
+plotly
+# Notebooks
+jupyterlab
+ipykernel
