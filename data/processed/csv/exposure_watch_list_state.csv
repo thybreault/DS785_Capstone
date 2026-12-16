@@ -1,0 +1,30 @@
+state_alpha,segment,soy_share_mean,mfp18_per_acre,boundary,prod_share,nearest_other_segment,exposure,boundary_note
+IL,Core Corn Belt,0.43028322125237495,48.85379672499777,False,0.14502998003043943,"Soybean-dependent, growing",High,
+IA,Core Corn Belt,0.4095299213811882,40.20075208617656,False,0.13580474435059095,"Soybean-dependent, growing",High,
+MN,Core Corn Belt,0.41218975624716014,35.47941859453461,False,0.08688665033217906,"Soybean-dependent, growing",High,
+IN,Core Corn Belt,0.4687935924595746,48.51828227131782,False,0.07670302598349209,"Soybean-dependent, growing",High,
+NE,Core Corn Belt,0.3115431621120066,33.78055651379424,False,0.0738321384660918,"Soybean-dependent, growing",High,
+OH,Core Corn Belt,0.5234856520741693,50.753390745464536,False,0.06325266375855604,"Soybean-dependent, growing",High,
+MO,Core Corn Belt,0.5338146485863602,41.30663770107426,True,0.062049612439383214,"Soybean-dependent, growing",High,"leans to Soybean-dependent, growing"
+SD,"Soybean-dependent, growing",0.34552320155170235,30.00266012335116,True,0.05241919457724019,Core Corn Belt,High,leans to Core Corn Belt
+ND,"Soybean-dependent, growing",0.2717077923914953,21.05712232535165,False,0.04892238522942504,"Small, diversified",High,
+AR,"Soybean-dependent, growing",0.5238732430643949,46.53638770850469,True,0.037790526772896606,Core Corn Belt,High,leans to Core Corn Belt
+MS,"Soybean-dependent, growing",0.5629868870416879,61.61590577020557,False,0.026156117861218055,Core Corn Belt,High,
+MI,Core Corn Belt,0.38624064613943343,34.36386118663162,False,0.024415065884016218,"Soybean-dependent, growing",High,
+WI,Core Corn Belt,0.2805792807439817,26.440930259759988,False,0.023810389906848483,"Soybean-dependent, growing",High,
+KY,"Soybean-dependent, growing",0.45627957035975525,41.246367509383376,False,0.02142868982456871,Core Corn Belt,High,
+TN,"Soybean-dependent, growing",0.49183953342705283,43.925348550632904,False,0.017449125634280974,"Small, diversified",High,
+NC,"Soybean-dependent, growing",0.4274523063371535,28.74965237541528,False,0.014652784127443802,"Small, diversified",High,
+LA,"Soybean-dependent, growing",0.4637200437215215,43.42795810414972,False,0.013512002999791765,"Small, diversified",High,
+PA,Core Corn Belt,0.24210933383363364,18.88505232208029,False,0.0068119820636855415,"Soybean-dependent, growing",High,
+NY,Core Corn Belt,0.18689808951107653,17.128871311166876,False,0.003648760966978323,"Small, diversified",High,
+KS,"Small, diversified",0.19880378767090184,25.467221841194597,False,0.03934072079804301,"Soybean-dependent, growing",Moderate,
+VA,"Small, diversified",0.39604919863312626,30.194207866394,True,0.005872093558203898,"Soybean-dependent, growing",Moderate,"leans to Soybean-dependent, growing"
+MD,"Small, diversified",0.365917780959804,26.62546238095238,False,0.005486343974441751,Core Corn Belt,Moderate,
+AL,"Small, diversified",0.2621417205421333,32.278984833898306,False,0.003520922700346694,"Soybean-dependent, growing",Moderate,
+SC,"Small, diversified",0.3177952026794595,19.575615547325103,False,0.003019355739860759,"Soybean-dependent, growing",Moderate,
+DE,"Small, diversified",0.3733700982940595,26.241473684210526,False,0.0018099120022600748,Core Corn Belt,Moderate,
+GA,"Small, diversified",0.07739534758670882,20.285440131578948,False,0.0017810603138453645,Southern Plains,Moderate,
+NJ,"Small, diversified",0.4625468729932337,33.01656227272727,True,0.0009608997689466085,"Soybean-dependent, growing",Moderate,"leans to Soybean-dependent, growing"
+OK,Southern Plains,0.06387133784644246,9.728262269378131,False,0.0027617979266481847,"Small, diversified",Low,
+TX,Southern Plains,0.00915398564969239,14.081039880697011,False,0.0008710520082773531,"Small, diversified",Low,
