@@ -3,7 +3,7 @@
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
-# Raw/interim data are re-creatable from the notebooks; keep them out of git
+# Raw/interim data are re-creatable from the notebooks;
 data/raw/**
 data/interim/**
 !data/raw/**/.gitkeep
